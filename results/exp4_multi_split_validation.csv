@@ -1,0 +1,5 @@
+Split,N_Pairs,Phi_Mean_Dev_Pct,P_Value
+Discovery (Schw low-l),19,16.918564193388857,0.134
+Conf 1 (Schw high-l),45,23.6027598988298,0.432
+Conf 2 (Kerr low-spin),186,18.440204496372996,0.065
+Conf 3 (Kerr high-spin),186,19.27635852530752,0.197

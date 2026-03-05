@@ -1,0 +1,15 @@
+Failure Mode Map: Damping Scramble Test
+If we randomize which damping values belong to which mode, does the correlation survive?
+
+a/M = 0.00: True r = +0.627 | Scrambled r = +0.003 (Z = 3.3) -> YES
+a/M = 0.10: True r = +0.627 | Scrambled r = +0.004 (Z = 3.4) -> YES
+a/M = 0.20: True r = +0.627 | Scrambled r = +0.005 (Z = 3.4) -> YES
+a/M = 0.30: True r = +0.626 | Scrambled r = -0.002 (Z = 3.4) -> YES
+a/M = 0.40: True r = +0.626 | Scrambled r = +0.009 (Z = 3.3) -> YES
+a/M = 0.50: True r = +0.627 | Scrambled r = +0.001 (Z = 3.6) -> YES
+a/M = 0.60: True r = +0.627 | Scrambled r = +0.007 (Z = 3.3) -> YES
+a/M = 0.70: True r = +0.628 | Scrambled r = +0.000 (Z = 3.4) -> YES
+a/M = 0.80: True r = +0.629 | Scrambled r = -0.006 (Z = 3.6) -> YES
+a/M = 0.90: True r = +0.632 | Scrambled r = -0.002 (Z = 3.4) -> YES
+a/M = 0.95: True r = +0.646 | Scrambled r = +0.003 (Z = 3.4) -> YES
+a/M = 0.99: True r = +0.672 | Scrambled r = -0.006 (Z = 3.8) -> YES
